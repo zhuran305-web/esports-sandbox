@@ -162,6 +162,30 @@
             "Stage 2"
           ],
           "pickOpenRounds": 2
+        },
+        {
+          "id": "stage3",
+          "type": "swiss",
+          "label": "第三阶段 · 瑞士轮",
+          "stageNames": [
+            "Stage 3"
+          ],
+          "pickOpenRounds": 2
+        },
+        {
+          "id": "playoffs",
+          "type": "placement",
+          "label": "淘汰赛",
+          "stageNames": [
+            "Playoffs"
+          ],
+          "expectRounds": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "expectTeams": 8
         }
       ]
     }
